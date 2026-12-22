@@ -1,4 +1,6 @@
 // JavaScript is dynamically typed language
+
+// ***************PRIMITIVE & NON-PRIMITIVE***************
 // Based on how we store and access the data its categorized into 2 category
 // 1. Primitive
 // 2. Non Primitive
@@ -31,3 +33,27 @@ const myfun = function(){
 console.log(typeof arr) // Objects
 console.log(typeof myObj) // Objects
 console.log(typeof myfun) // function
+// *************************************************
+
+
+// ***************STACK & HEAP MEMORY***************
+// Stack => Primitive
+// Heap => Non-Primitive
+console.log()
+let myName = "priyanshu" // goes to Stack
+let anotherName = myName // got copy
+console.log(anotherName)
+anotherName = "Prine"
+console.log(myName)
+console.log(anotherName)
+
+console.log()
+let obj = {
+    email : "iam@gmail.com",
+    upi : "payment@upi"
+} // HEAP
+
+let obj2 = obj // we got reference
+obj2.email = "youare@gmail.com"
+console.log(obj.email , '\n' ,obj2.email)
+
