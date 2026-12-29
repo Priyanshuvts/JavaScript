@@ -1,4 +1,4 @@
-// ****************************TRUTHY & FALSY*****************************
+// ****************************FOR EACH*****************************
 // for each
 const coding = ["js", "ruby", "java", "python", "cpp"]
 // coding.forEach(function (item) {
